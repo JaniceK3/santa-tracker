@@ -1,0 +1,6 @@
+{
+  "name": "North Star Santa Tracker",
+  "description": "A cozy twilight 3D Santa Tracker with golden city lights, live Christmas Eve countdown, Demo Flight Preview, 24-day World Holiday Traditions advent calendar, and real-time in-app flight alerts.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
