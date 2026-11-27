@@ -3,7 +3,7 @@
 An interactive 3D Santa Tracker featuring a twilight Earth globe, continuous autonomous sleigh flight, Aerospace Mission Control HUD telemetry, personalized gift delivery tracking, holiday carols, and an unlockable Santa Photobooth.
 
 ## Live Demo
-[santa-tracker-live](https://flipcanva.web.app/?room=TWFPZW)
+[santa-tracker-live](https://santa-tracker-8ad52.web.app)
 
 ## Features
 
