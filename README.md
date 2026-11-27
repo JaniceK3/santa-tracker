@@ -2,6 +2,9 @@
 
 An interactive 3D Santa Tracker featuring a twilight Earth globe, continuous autonomous sleigh flight, Aerospace Mission Control HUD telemetry, personalized gift delivery tracking, holiday carols, and an unlockable Santa Photobooth.
 
+## Live Demo
+[santa-tracker-live](https://flipcanva.web.app/?room=TWFPZW)
+
 ## Features
 
 - **3D Satellite Earth & Autonomous Sleigh Flight**: Interactive Three.js globe using NASA GIBS satellite imagery (`/api/earth-texture`) with procedural texture fallback, day/night solar terminator, clouds, and a smooth 26-stop global spline route.
